@@ -3,93 +3,146 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muath Mostafa - Personal Website & Projects</title>
+    <title>Muath Mostafa | Information Technology Portfolio &amp; Projects</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
         <div class="container">
             <h1>Muath Mostafa</h1>
-            <p class="tagline">Information Technology & Cybersecurity Undergraduate | Software Developer</p>
-            <nav>
+            <p class="tagline">Information Technology Major at William Paterson University</p>
+            <nav class="main-nav" aria-label="Main navigation">
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#background">Background</a></li>
+                    <li><a href="#projects">Projects</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <div class="main-wrapper container">
-        <main class="main-content">
+    <div class="container layout">
+        <main id="main-content" tabindex="-1" class="content">
             <section id="about" class="card">
                 <h2>About Me</h2>
-                <div class="about-content">
-                    <img src="images/photo.jpg" alt="Muath Mostafa photo" class="profile-photo">
-                    <div>
-                        <p>Welcome to my personal website! I am an undergraduate student pursuing a Bachelor of Science in Information Technology with a concentration in Cybersecurity at William Paterson University.</p>
-                        <p>My academic and professional focus includes system administration, network security, and full-stack development, with a strong emphasis on building secure, robust digital applications.</p>
+                <div class="about-row">
+                    <img src="images/photo.jpg" alt="Portrait of Muath Mostafa wearing glasses, a white dress shirt, and a dark suit" class="profile-photo" width="140" height="140">
+                    <div class="about-text">
+                        <p>I am Muath Mostafa, an undergraduate student pursuing a Bachelor of Science in Information Technology with a concentration in Cybersecurity at William Paterson University.</p>
+                        <p>I focus on building reliable systems and clear web interfaces while strengthening my skills in Linux administration, networking, SQL, and web development.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="background" class="card">
+                <h2>Background &amp; Interests</h2>
+                <p class="section-intro">My coursework and lab practice focus on how operating systems, networks, databases, and web applications work together.</p>
+                <div class="two-col">
+                    <div class="info-box">
+                        <h3>Technical Focus</h3>
+                        <ul class="plain-list">
+                            <li>Linux system administration on Fedora</li>
+                            <li>Networking and traffic analysis with Wireshark</li>
+                            <li>Database querying and design with SQL and MongoDB</li>
+                            <li>Web development using semantic HTML, CSS, and Java</li>
+                        </ul>
+                    </div>
+                    <div class="info-box">
+                        <h3>Usability &amp; Security</h3>
+                        <p>When building websites and class projects, I prioritize readable typography, keyboard-friendly navigation, logical headings, and practical security controls.</p>
                     </div>
                 </div>
             </section>
 
             <section id="projects" class="card">
-                <h2>Featured Project: BotShield</h2>
-                <p class="project-subtitle">Securing the Digital Frontier Through Advanced AI Bot Detection</p>
-                
-                <div class="project-grid">
-                    <div class="project-box">
-                        <h3>Executive Summary</h3>
-                        <p>BotShield is a biometric-based security layer designed to distinguish human behavior from autonomous AI agents across high-stakes environments like online testing and retail platforms.</p>
-                    </div>
-                    
-                    <div class="project-box">
-                        <h3>The Problem</h3>
-                        <p>Traditional security measures struggle against sophisticated AI-assisted cheating and scripts. Over 51% of global web traffic is now automated, threatening academic integrity and retail ecosystems.</p>
-                    </div>
+                <h2>Projects</h2>
+                <p class="section-intro">Coursework and personal projects highlighting my interest in security and web development.</p>
+                <div class="project-list">
+                    <article class="project-item">
+                        <h3>BotShield</h3>
+                        <p class="project-meta">AI Bot Detection Concept</p>
+                        <p>BotShield is a behavioral security layer designed to distinguish human users from automated scripts and AI agents during online testing and high-demand retail checkouts.</p>
+                        <p>Because automated requests account for more than half of global web traffic, detecting non-human activity helps protect academic integrity and platform fairness.</p>
+                    </article>
+
+                    <article class="project-item">
+                        <h3>Personal Portfolio Website</h3>
+                        <p class="project-meta">Semantic HTML5 &amp; CSS3</p>
+                        <p>A hand-coded portfolio site built without frameworks, structured around WCAG accessibility standards, verified color contrast, keyboard navigation, and responsive Flexbox layout.</p>
+                    </article>
                 </div>
             </section>
 
             <section id="contact" class="card">
-                <h2>Get in Touch</h2>
-                <p>Feel free to reach out for collaboration, technical discussions, or professional inquiries.</p>
-                <ul class="contact-links" style="list-style: none; margin-top: 10px;">
-                    <li style="margin: 8px 0;">GitHub Repository: <a href="https://github.com/moathwilliam99-spec/my-personal-website" target="_blank" style="color: #2980b9; text-decoration: none;">github.com/moathwilliam99-spec/my-personal-website</a></li>
-                    <li style="margin: 8px 0;">Live Website: <a href="https://moathwilliam99-spec.github.io/my-personal-website/" target="_blank" style="color: #2980b9; text-decoration: none;">moathwilliam99-spec.github.io/my-personal-website</a></li>
-                </ul>
+                <h2>Contact</h2>
+                <p class="section-intro">Send a message about coursework, technical topics, or project collaboration, or visit my project links directly.</p>
+                <div class="contact-grid">
+                    <form class="contact-form" action="#contact" method="get">
+                        <h3>Send a Message</h3>
+                        <div class="form-field">
+                            <label for="contact-name">Full Name</label>
+                            <input type="text" id="contact-name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" name="subject" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+
+                    <div class="contact-links-box">
+                        <h3>Project &amp; Code Links</h3>
+                        <ul class="link-list">
+                            <li><a href="https://github.com/moathwilliam99-spec/my-personal-website">Personal Website Source Code on GitHub</a></li>
+                            <li><a href="https://moathwilliam99-spec.github.io/my-personal-website/">Published Personal Website on GitHub Pages</a></li>
+                        </ul>
+                    </div>
+                </div>
             </section>
         </main>
 
-        <aside class="sidebar">
-            <div class="card widget">
-                <h3>Quick Profile</h3>
+        <aside class="sidebar" aria-label="Quick profile and technical stack">
+            <section class="card widget">
+                <h2>Quick Profile</h2>
                 <ul class="sidebar-list">
-                    <li><strong>Major:</strong> IT & Cybersecurity</li>
-                    <li><strong>University:</strong> William Paterson U.</li>
-                    <li><strong>Focus:</strong> NetSec & Full-Stack</li>
-                    <li><strong>Status:</strong> Active Developer</li>
+                    <li><strong>Major:</strong> Information Technology</li>
+                    <li><strong>Concentration:</strong> Cybersecurity</li>
+                    <li><strong>University:</strong> William Paterson University</li>
+                    <li><strong>Interests:</strong> Linux, Networking, SQL, Web Dev</li>
                 </ul>
-            </div>
+            </section>
 
-            <div class="card widget" id="skills">
-                <h3>Core Tech Stack</h3>
-                <div class="tag-cloud">
-                    <span class="tag">Linux / Fedora</span>
-                    <span class="tag">Java</span>
-                    <span class="tag">HTML / CSS</span>
-                    <span class="tag">Wireshark</span>
-                    <span class="tag">MongoDB</span>
-                    <span class="tag">Git & GitHub</span>
-                </div>
-            </div>
+            <section class="card widget" id="skills">
+                <h2>Core Tech Stack</h2>
+                <ul class="tag-list">
+                    <li class="tag">Linux / Fedora</li>
+                    <li class="tag">Networking</li>
+                    <li class="tag">SQL</li>
+                    <li class="tag">HTML / CSS</li>
+                    <li class="tag">Java</li>
+                    <li class="tag">Wireshark</li>
+                    <li class="tag">MongoDB</li>
+                    <li class="tag">Git &amp; GitHub</li>
+                </ul>
+            </section>
         </aside>
     </div>
 
-    <footer>
+    <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2026 Muath Mostafa. All rights reserved. Built with HTML5 & CSS3.</p>
+            <p>&copy; 2026 Muath Mostafa. Hand-coded with HTML5 and CSS3.</p>
         </div>
     </footer>
 </body>
